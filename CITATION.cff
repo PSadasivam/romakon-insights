@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these findings or aggregates, please cite them as below, and cite the upstream data sources named in each note."
+title: "Romakon Insights: Field Notes, aggregates and predictions from the Romakon deep space archive"
+type: dataset
+authors:
+  - family-names: Sadasivam
+    given-names: Prabhu
+    orcid: "https://orcid.org/0009-0008-0069-693X"
+    affiliation: "Prabhu's Deep Space Labs"
+repository-code: "https://github.com/PSadasivam/romakon-insights"
+url: "https://prabhusadasivam.com/romakon"
+license: CC-BY-4.0
+date-released: "2026-12-23"
+keywords:
+  - near-Earth asteroids
+  - close approaches
+  - geomagnetic activity
+  - Kp index
+  - observational selection effects
+  - space weather
