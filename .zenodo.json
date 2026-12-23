@@ -1,7 +1,7 @@
 {
   "upload_type": "dataset",
-  "title": "Romakon Insights: Field Notes, aggregates and predictions from the Romakon deep space archive",
-  "description": "Findings, presentation-scale aggregates and dated, falsifiable predictions from Romakon, the curated deep space archive of Prabhu's Deep Space Labs (geomagnetic Kp index since 1932; asteroid close approaches to Earth since 1900). The archive's records are not distributed; every underlying observation is available from its public source (GFZ Potsdam, NOAA SWPC, NASA/JPL, NASA CNEOS), named in each note.",
+  "title": "ROMAKON Insights: Field Notes, aggregates and predictions from the ROMAKON deep space archive",
+  "description": "Findings, presentation-scale aggregates and dated, falsifiable predictions from ROMAKON, the curated deep space archive of Prabhu's Deep Space Labs (geomagnetic Kp index since 1932; asteroid close approaches to Earth since 1900). The archive's records are not distributed; every underlying observation is available from its public source (GFZ Potsdam, NOAA SWPC, NASA/JPL, NASA CNEOS), named in each note.",
   "creators": [
     {
       "name": "Sadasivam, Prabhu",
