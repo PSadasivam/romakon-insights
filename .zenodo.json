@@ -1,0 +1,35 @@
+{
+  "upload_type": "dataset",
+  "title": "Romakon Insights: Field Notes, aggregates and predictions from the Romakon deep space archive",
+  "description": "Findings, presentation-scale aggregates and dated, falsifiable predictions from Romakon, the curated deep space archive of Prabhu's Deep Space Labs (geomagnetic Kp index since 1932; asteroid close approaches to Earth since 1900). The archive's records are not distributed; every underlying observation is available from its public source (GFZ Potsdam, NOAA SWPC, NASA/JPL, NASA CNEOS), named in each note.",
+  "creators": [
+    {
+      "name": "Sadasivam, Prabhu",
+      "affiliation": "Prabhu's Deep Space Labs",
+      "orcid": "0009-0008-0069-693X"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "near-Earth asteroids",
+    "close approaches",
+    "geomagnetic activity",
+    "Kp index",
+    "observational selection effects",
+    "space weather",
+    "preregistered predictions"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://prabhusadasivam.com/romakon",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://prabhusadasivam.com/field-notes/better-at-looking",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-other"
+    }
+  ]
+}

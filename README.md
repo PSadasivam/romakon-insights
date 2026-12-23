@@ -1,5 +1,7 @@
 # Romakon Insights
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25577019.svg)](https://doi.org/10.5281/zenodo.25577019)
+
 Findings, published aggregates and dated predictions from **Romakon™**, the curated deep space archive of
 [Prabhu's Deep Space Labs](https://prabhusadasivam.com/romakon).
 
@@ -46,6 +48,15 @@ India in the *Pañcasiddhāntikā*. One was the *Romaka Siddhānta*, "the doctri
 reached India from the Roman world and was reworked into a tradition of its own. Its original text is lost; it
 survives only because Varāhamihira collected and kept it. Romakon is named in that tradition: draw on the work
 of many, curate it into something new, and keep what would otherwise be lost.
+
+## How to cite
+
+Sadasivam, P. (2026). *Romakon Insights: Field Notes, aggregates and predictions from the Romakon deep space
+archive*. Zenodo. https://doi.org/10.5281/zenodo.25577019
+
+This DOI always resolves to the latest release; each release also has its own DOI (v1.0.0:
+[10.5281/zenodo.25577020](https://doi.org/10.5281/zenodo.25577020)), which fixes the exact content, including
+the wording and date of each registered prediction. Please also cite the upstream data sources named in each note.
 
 ## License
 

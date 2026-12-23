@@ -19,4 +19,5 @@ except to add the result, and results are published whatever the outcome.
 - **Scoring:** both parts must hold. If passes exceed 260, Rubin is also finding the smallest, closest objects
   and the reading is wrong. If discoveries stay at or below 4,000, Rubin's effect was smaller or slower than
   expected and the test is inconclusive.
+- **Archived:** frozen in release v1.0.0, [doi:10.5281/zenodo.25577020](https://doi.org/10.5281/zenodo.25577020) (December 23, 2026).
 - **Result:** to be added after March 31, 2028.

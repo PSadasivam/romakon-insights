@@ -10,6 +10,14 @@ authors:
 repository-code: "https://github.com/PSadasivam/romakon-insights"
 url: "https://prabhusadasivam.com/romakon"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.25577019"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25577019"
+    description: "All versions (resolves to the latest release)"
+  - type: doi
+    value: "10.5281/zenodo.25577020"
+    description: "v1.0.0"
 date-released: "2026-12-23"
 keywords:
   - near-Earth asteroids
