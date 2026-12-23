@@ -58,6 +58,10 @@ This DOI always resolves to the latest release; each release also has its own DO
 [10.5281/zenodo.25577020](https://doi.org/10.5281/zenodo.25577020)), which fixes the exact content, including
 the wording and date of each registered prediction. Please also cite the upstream data sources named in each note.
 
+Releases are deliberate research milestones (a new note, a registered or scored prediction, a correction) and
+are archived permanently at Zenodo; see
+[ADR-010](https://github.com/PSadasivam/deep-space-portal/blob/main/docs/zenodo-adr.md).
+
 ## License
 
 Text, charts and data files in this repository are licensed under
