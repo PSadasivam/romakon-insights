@@ -4,6 +4,12 @@ Releases are archived permanently at Zenodo (all versions: [10.5281/zenodo.25577
 Published findings and registered predictions are never edited silently; corrections are released and
 explained here.
 
+## Unreleased
+
+- Field Note 01: added `data/retroactive_growth.csv`, the per-decade counts behind "the past keeps changing",
+  and stated the figure precisely (1900 to 1909: 932 to 968, +3.9%, between the April 30 and December 22, 2026
+  snapshots; previously rounded to 4%).
+
 ## v1.0.1 · December 23, 2026
 
 Archived: [10.5281/zenodo.25582968](https://doi.org/10.5281/zenodo.25582968).

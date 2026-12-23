@@ -29,9 +29,10 @@ to today, as computed by NASA's Jet Propulsion Laboratory: 34,009 recorded passe
 
   This is a selection effect: a five-meter rock is too faint to see unless it comes very close.
 - **The past keeps changing.** Approaches before about 1990 were not observed at the time; JPL computes them
-  backward from orbits of asteroids discovered since. Between April and December 2026, recorded approaches
-  before 2026 grew from 31,440 to 32,190, and the 1900s decade from 932 to 968: a century-old record grew
-  by 4% in eight months.
+  backward from orbits of asteroids discovered since. Between our archive snapshots of April 30 and
+  December 22, 2026, recorded approaches dated 1900 to 1909 grew from 932 to 968 (+3.9%), those before 1990
+  from 10,820 to 11,339 (+4.8%), and all those before 2026 from 31,440 to 32,190 (+2.4%). Every decade grew.
+  See [`data/retroactive_growth.csv`](data/retroactive_growth.csv).
 
 ## For decision-makers
 
@@ -66,6 +67,7 @@ Catalina. So Rubin should lift discoveries without lifting the closest passes, b
 |---|---|
 | [`data/yearly_counts.csv`](data/yearly_counts.csv) | 1990 to 2026: passes inside one lunar distance (JPL, via ROMAKON, approach dates through Dec 22, 2026) and near-Earth asteroid discoveries, all surveys (CNEOS, data as of Dec 19, 2026). 2026 is partial |
 | [`data/size_by_distance.csv`](data/size_by_distance.csv) | Passes, median H and share with H above 26 for three distance bands |
+| [`data/retroactive_growth.csv`](data/retroactive_growth.csv) | Recorded close approaches per decade (1900 to 2025) in two ROMAKON snapshots, April 30 and December 22, 2026, with the number and percentage added. The April snapshot is an archive vintage kept by ROMAKON; JPL serves only its current catalog |
 
 - Correlation: Pearson, complete years 2000 to 2025.
 - Sizes: diameter from H with albedos 0.05 to 0.25.
