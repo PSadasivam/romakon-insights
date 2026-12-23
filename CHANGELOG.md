@@ -1,0 +1,20 @@
+# Changelog
+
+Releases are archived permanently at Zenodo (all versions: [10.5281/zenodo.25577019](https://doi.org/10.5281/zenodo.25577019)).
+Published findings and registered predictions are never edited silently; corrections are released and
+explained here.
+
+## v1.0.1 · December 23, 2026
+
+**Correction to Field Note 01.** v1.0.0 described the archive as holding "34,034 passes in all". That figure
+was the total held, including 25 close approaches predicted for the four weeks after the December 22, 2026
+cutoff. The recorded count before the cutoff was 34,009. The text now says so, and states the counting rule:
+figures count recorded approaches (dated before the cutoff); predicted approaches are excluded.
+
+Unchanged: every finding, the chart, both data files and prediction P-2026-01. The 1,682 passes inside one
+lunar distance include no predicted approaches.
+
+## v1.0.0 · December 23, 2026
+
+First release: Field Note 01 ("The Sky Didn't Get Busier. We Got Better at Looking."), its aggregates, and
+prediction P-2026-01 ([10.5281/zenodo.25577020](https://doi.org/10.5281/zenodo.25577020)).

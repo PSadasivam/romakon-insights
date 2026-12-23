@@ -18,6 +18,7 @@ freely available from its source, linked in each note, so every finding here can
 | [`field-notes/`](field-notes/) | One folder per Field Note: the note, its chart and the aggregates behind it (`data/*.csv`) |
 | [`predictions/`](predictions/README.md) | Every prediction we have registered, before the data existed, and how each was scored |
 | [`CITATION.cff`](CITATION.cff) | How to cite this work |
+| [`CHANGELOG.md`](CHANGELOG.md) | Every release, and every correction, explained |
 
 ## Field Notes
 

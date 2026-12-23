@@ -11,7 +11,8 @@ alone they recorded 189. The asteroids didn't change. Our telescopes did.
 ## The science: what the record shows
 
 ROMAKON holds every asteroid close approach to Earth within 0.05 au (about 19.5 lunar distances) from 1900
-to today, as computed by NASA's Jet Propulsion Laboratory: 34,034 passes in all.
+to today, as computed by NASA's Jet Propulsion Laboratory: 34,009 recorded passes before December 22,
+2026, plus 25 predicted for the following four weeks.
 
 - **The count tracks discoveries.** From 2000 to 2025, the yearly number of passes inside one lunar distance
   and the yearly number of near-Earth asteroid discoveries (NASA CNEOS, all surveys) have a Pearson
@@ -69,7 +70,13 @@ Catalina. So Rubin should lift discoveries without lifting the closest passes, b
 - Correlation: Pearson, complete years 2000 to 2025.
 - Sizes: diameter from H with albedos 0.05 to 0.25.
 - Close-approach counts are computed from JPL's current orbit catalog and grow as asteroids are discovered;
-  numbers here are as of the date above.
+  numbers here are as of the date above. Every figure counts recorded approaches dated before 00:00 UTC on
+  December 22, 2026; predicted approaches after that are excluded.
+
+**Correction, December 23, 2026 (v1.0.1).** Version 1.0.0 gave the archive's size as "34,034 passes in all".
+That total included 25 approaches predicted for the following four weeks; 34,009 were recorded before the
+cutoff. No finding, chart, data file or prediction depended on it: the 1,682 passes inside one lunar distance
+include no predicted ones. See [CHANGELOG.md](../../CHANGELOG.md).
 
 ## Sources
 
