@@ -6,6 +6,10 @@ explained here.
 
 ## Unreleased
 
+- Precision: the archive covers close approaches listed in NASA/JPL's close-approach data (near-Earth
+  objects: almost all asteroids; 8 of 34,034 rows are comets, none inside one lunar distance, so no Field Note
+  01 figure changes). Interpretive wording now states that the evidence is consistent with changing
+  observational capability, rather than implying correlation proves cause.
 - Field Note 01: added `data/retroactive_growth.csv`, the per-decade counts behind "the past keeps changing",
   and stated the figure precisely (1900 to 1909: 932 to 968, +3.9%, between the April 30 and December 22, 2026
   snapshots; previously rounded to 4%).

@@ -6,7 +6,8 @@ Findings, published aggregates and dated predictions from **ROMAKON™**, the cu
 [Prabhu's Deep Space Labs](https://prabhusadasivam.com/romakon).
 
 ROMAKON holds a century of space records: Earth's geomagnetic activity every three hours since 1932, and
-every asteroid close approach to Earth within 0.05 au since 1900. The records come from GFZ Potsdam, NOAA and
+every close approach to Earth within 0.05 au listed in NASA/JPL's close-approach data since 1900 (near-Earth
+objects: almost all asteroids, a few comets). The records come from GFZ Potsdam, NOAA and
 NASA/JPL. We unify them, correct them and keep them current. This repository holds what the archive
 *reveals*. The archive itself is proprietary and is not distributed. Every underlying observation remains
 freely available from its source, linked in each note, so every finding here can be checked independently.

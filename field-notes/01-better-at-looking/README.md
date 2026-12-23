@@ -4,17 +4,18 @@
 *Illustrated version: [prabhusadasivam.com/field-notes/better-at-looking](https://prabhusadasivam.com/field-notes/better-at-looking)*
 
 In the whole of the 1990s, astronomers recorded 13 asteroids passing closer to Earth than the Moon. In 2025
-alone they recorded 189. The asteroids didn't change. Our telescopes did.
+alone they recorded 189. The asteroids almost certainly didn't change. Our telescopes did.
 
 ![Recorded passes closer than the Moon per year, 1995 to 2026, with near-Earth asteroid discoveries per year](chart.png)
 
 ## The science: what the record shows
 
-ROMAKON holds every asteroid close approach to Earth within 0.05 au (about 19.5 lunar distances) from 1900
+ROMAKON holds every close approach to Earth within 0.05 au (about 19.5 lunar distances) listed in NASA/JPL's
+close-approach data from 1900
 to today, as computed by NASA's Jet Propulsion Laboratory: 34,009 recorded passes before December 22,
 2026, plus 25 predicted for the following four weeks.
 
-- **The count tracks discoveries.** From 2000 to 2025, the yearly number of passes inside one lunar distance
+- **The count closely tracks discovery activity.** From 2000 to 2025, the yearly number of passes inside one lunar distance
   and the yearly number of near-Earth asteroid discoveries (NASA CNEOS, all surveys) have a Pearson
   correlation of **0.96**. Jumps line up with surveys reaching scale: LINEAR (1998), Catalina (2004),
   Pan-STARRS (2011), ATLAS (2017).
