@@ -6,6 +6,8 @@ explained here.
 
 ## v1.0.1 · December 23, 2026
 
+Archived: [10.5281/zenodo.25582968](https://doi.org/10.5281/zenodo.25582968).
+
 **Correction to Field Note 01.** v1.0.0 described the archive as holding "34,034 passes in all". That figure
 was the total held, including 25 close approaches predicted for the four weeks after the December 22, 2026
 cutoff. The recorded count before the cutoff was 34,009. The text now says so, and states the counting rule:

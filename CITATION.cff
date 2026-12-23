@@ -18,6 +18,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25577020"
     description: "v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25582968"
+    description: "v1.0.1 (Field Note 01 correction)"
 date-released: "2026-12-23"
 keywords:
   - near-Earth asteroids
