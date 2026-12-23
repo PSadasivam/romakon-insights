@@ -1,6 +1,6 @@
 # Field Note 01: The Sky Didn't Get Busier. We Got Better at Looking.
 
-*Field Notes from the Romakon Archive · Asteroids · Published December 22, 2026 · Data as of December 22, 2026*
+*Field Notes from the ROMAKON Archive · Asteroids · Published December 22, 2026 · Data as of December 22, 2026*
 *Illustrated version: [prabhusadasivam.com/field-notes/better-at-looking](https://prabhusadasivam.com/field-notes/better-at-looking)*
 
 In the whole of the 1990s, astronomers recorded 13 asteroids passing closer to Earth than the Moon. In 2025
@@ -10,7 +10,7 @@ alone they recorded 189. The asteroids didn't change. Our telescopes did.
 
 ## The science: what the record shows
 
-Romakon holds every asteroid close approach to Earth within 0.05 au (about 19.5 lunar distances) from 1900
+ROMAKON holds every asteroid close approach to Earth within 0.05 au (about 19.5 lunar distances) from 1900
 to today, as computed by NASA's Jet Propulsion Laboratory: 34,034 passes in all.
 
 - **The count tracks discoveries.** From 2000 to 2025, the yearly number of passes inside one lunar distance
@@ -63,7 +63,7 @@ Catalina. So Rubin should lift discoveries without lifting the closest passes, b
 
 | File | Contents |
 |---|---|
-| [`data/yearly_counts.csv`](data/yearly_counts.csv) | 1990 to 2026: passes inside one lunar distance (JPL, via Romakon, approach dates through Dec 22, 2026) and near-Earth asteroid discoveries, all surveys (CNEOS, data as of Dec 19, 2026). 2026 is partial |
+| [`data/yearly_counts.csv`](data/yearly_counts.csv) | 1990 to 2026: passes inside one lunar distance (JPL, via ROMAKON, approach dates through Dec 22, 2026) and near-Earth asteroid discoveries, all surveys (CNEOS, data as of Dec 19, 2026). 2026 is partial |
 | [`data/size_by_distance.csv`](data/size_by_distance.csv) | Passes, median H and share with H above 26 for three distance bands |
 
 - Correlation: Pearson, complete years 2000 to 2025.

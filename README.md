@@ -1,11 +1,11 @@
-# Romakon Insights
+# ROMAKON Insights
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25577019.svg)](https://doi.org/10.5281/zenodo.25577019)
 
-Findings, published aggregates and dated predictions from **Romakon™**, the curated deep space archive of
+Findings, published aggregates and dated predictions from **ROMAKON™**, the curated deep space archive of
 [Prabhu's Deep Space Labs](https://prabhusadasivam.com/romakon).
 
-Romakon holds a century of space records: Earth's geomagnetic activity every three hours since 1932, and
+ROMAKON holds a century of space records: Earth's geomagnetic activity every three hours since 1932, and
 every asteroid close approach to Earth within 0.05 au since 1900. The records come from GFZ Potsdam, NOAA and
 NASA/JPL. We unify them, correct them and keep them current. This repository holds what the archive
 *reveals*. The archive itself is proprietary and is not distributed. Every underlying observation remains
@@ -41,17 +41,19 @@ sources. To work with the underlying observations, use the sources directly:
 - **Asteroid close approaches:** NASA/JPL Solar System Dynamics, [SBDB close-approach data](https://ssd-api.jpl.nasa.gov/doc/cad.html) (public domain).
 - **Near-Earth asteroid discoveries:** NASA Center for Near-Earth Object Studies, [discovery statistics](https://cneos.jpl.nasa.gov/stats/) (public domain).
 
-## Why "Romakon"
+## Why "ROMAKON"
 
-Around 505 CE in Ujjain, the astronomer Varāhamihira summarized the five schools of astronomy then known in
-India in the *Pañcasiddhāntikā*. One was the *Romaka Siddhānta*, "the doctrine of the Romans": astronomy that
-reached India from the Roman world and was reworked into a tradition of its own. Its original text is lost; it
-survives only because Varāhamihira collected and kept it. Romakon is named in that tradition: draw on the work
-of many, curate it into something new, and keep what would otherwise be lost.
+In the sixth century, at Ujjain, the astronomer Varāhamihira summarized the five schools of astronomy then known
+in India in the *Pañcasiddhāntikā*. One was the *Romaka Siddhānta*, "the doctrine of the Romans": Greek astronomy
+(the epicycle theory, Hipparchus's tropical year and the Metonic cycle) that reached India from the Greco-Roman world
+and was reworked into a tradition of its own. Its original text is lost; it survives because Varāhamihira collected
+and kept it. ROMAKON (pronounced *ROH-mah-kon*) is a modern coinage in that tradition: draw on the work of many,
+examine it from a new perspective, and keep what would otherwise be lost. The founder's story:
+[prabhusadasivam.com/romakon/story](https://prabhusadasivam.com/romakon/story).
 
 ## How to cite
 
-Sadasivam, P. (2026). *Romakon Insights: Field Notes, aggregates and predictions from the Romakon deep space
+Sadasivam, P. (2026). *ROMAKON Insights: Field Notes, aggregates and predictions from the ROMAKON deep space
 archive*. Zenodo. https://doi.org/10.5281/zenodo.25577019
 
 This DOI always resolves to the latest release; each release also has its own DOI (v1.0.0:
@@ -66,7 +68,7 @@ are archived permanently at Zenodo; see
 
 Text, charts and data files in this repository are licensed under
 [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0). Upstream data remains under its own
-terms, listed above. Romakon is a trademark of Prabhu Sadasivam; the license does not grant rights to the name.
+terms, listed above. ROMAKON is a trademark of Prabhu Sadasivam; the license does not grant rights to the name.
 
 ## Contact
 
