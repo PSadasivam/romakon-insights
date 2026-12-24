@@ -26,6 +26,7 @@ freely available from its source, linked in each note, so every finding here can
 | No. | Date | Title |
 |---|---|---|
 | 01 | Dec 22, 2026 | [The Sky Didn't Get Busier. We Got Better at Looking.](field-notes/01-better-at-looking/README.md) |
+| 02 | Dec 23, 2026 | [The Past Is Still Changing](field-notes/02-past-still-changing/README.md) |
 
 Each note has three layers: the science, why it matters for decision-makers, and open questions for students
 and researchers. The full illustrated versions are at
