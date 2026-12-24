@@ -18,7 +18,9 @@
     "Kp index",
     "observational selection effects",
     "space weather",
-    "preregistered predictions"
+    "preregistered predictions",
+    "data vintages",
+    "catalog revision"
   ],
   "related_identifiers": [
     {
@@ -28,6 +30,11 @@
     },
     {
       "identifier": "https://prabhusadasivam.com/field-notes/better-at-looking",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://prabhusadasivam.com/field-notes/past-still-changing",
       "relation": "isSupplementTo",
       "resource_type": "publication-other"
     }

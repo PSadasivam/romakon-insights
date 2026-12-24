@@ -6,6 +6,11 @@ explained here.
 
 ## Unreleased
 
+- Field Note 02, "The Past Is Still Changing": an approach-by-approach comparison of the April 30 and December
+  22, 2026 archive snapshots. The 1900 to 1909 record grew by 36 (+3.9%): 15 approaches from asteroids
+  discovered in 2026, 16 from refined orbits of known asteroids, 9 from other newcomers, 4 removed. Adds
+  `snapshot_comparison.csv` (per decade, by cause) and `uncertainty_1900_1909.csv` (JPL 3-sigma timing
+  uncertainty, added vs earlier approaches). Commits to repeating the measurement on April 30, 2027.
 - Precision: the archive covers close approaches listed in NASA/JPL's close-approach data (near-Earth
   objects: almost all asteroids; 8 of 34,034 rows are comets, none inside one lunar distance, so no Field Note
   01 figure changes). Interpretive wording now states that the evidence is consistent with changing
