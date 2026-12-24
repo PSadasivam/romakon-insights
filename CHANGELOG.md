@@ -4,7 +4,9 @@ Releases are archived permanently at Zenodo (all versions: [10.5281/zenodo.25577
 Published findings and registered predictions are never edited silently; corrections are released and
 explained here.
 
-## Unreleased
+## v1.1.0 · December 23, 2026
+
+Second Field Note, plus precision updates to the first.
 
 - Field Note 02, "The Past Is Still Changing": an approach-by-approach comparison of the April 30 and December
   22, 2026 archive snapshots. The 1900 to 1909 record grew by 36 (+3.9%): 15 approaches from asteroids
