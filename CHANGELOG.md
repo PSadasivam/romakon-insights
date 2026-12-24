@@ -6,6 +6,8 @@ explained here.
 
 ## v1.1.0 · December 23, 2026
 
+Archived: [10.5281/zenodo.25584672](https://doi.org/10.5281/zenodo.25584672).
+
 Second Field Note, plus precision updates to the first.
 
 - Field Note 02, "The Past Is Still Changing": an approach-by-approach comparison of the April 30 and December
